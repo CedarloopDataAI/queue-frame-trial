@@ -1,0 +1,337 @@
+{
+  "blocks": 48,
+  "cells": {
+    "all": {
+      "both": {
+        "correct": 195.0,
+        "raw_A": 767,
+        "raw_hits": 385,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 259.0,
+        "raw_A": 766,
+        "raw_hits": 386,
+        "ties": 0
+      },
+      "none": {
+        "correct": 212.0,
+        "raw_A": 767,
+        "raw_hits": 385,
+        "ties": 0
+      },
+      "note": {
+        "correct": 205.0,
+        "raw_A": 766,
+        "raw_hits": 386,
+        "ties": 0
+      },
+      "pairs": 384,
+      "router": {
+        "correct": 285.0,
+        "raw_A": 766,
+        "raw_hits": 386,
+        "ties": 0
+      }
+    },
+    "observed": {
+      "both": {
+        "correct": 83.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 85.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "none": {
+        "correct": 120.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "note": {
+        "correct": 111.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "pairs": 192,
+      "router": {
+        "correct": 111.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      }
+    },
+    "observed_agree": {
+      "both": {
+        "correct": 58.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 71.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "none": {
+        "correct": 58.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "note": {
+        "correct": 58.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "pairs": 96,
+      "router": {
+        "correct": 58.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      }
+    },
+    "observed_oppose": {
+      "both": {
+        "correct": 25.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 14.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "none": {
+        "correct": 62.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "note": {
+        "correct": 53.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "pairs": 96,
+      "router": {
+        "correct": 53.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      }
+    },
+    "ordinary": {
+      "both": {
+        "correct": 112.0,
+        "raw_A": 383,
+        "raw_hits": 193,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 174.0,
+        "raw_A": 382,
+        "raw_hits": 194,
+        "ties": 0
+      },
+      "none": {
+        "correct": 92.0,
+        "raw_A": 383,
+        "raw_hits": 193,
+        "ties": 0
+      },
+      "note": {
+        "correct": 94.0,
+        "raw_A": 382,
+        "raw_hits": 194,
+        "ties": 0
+      },
+      "pairs": 192,
+      "router": {
+        "correct": 174.0,
+        "raw_A": 382,
+        "raw_hits": 194,
+        "ties": 0
+      }
+    },
+    "ordinary_agree": {
+      "both": {
+        "correct": 62.0,
+        "raw_A": 191,
+        "raw_hits": 97,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 88.0,
+        "raw_A": 190,
+        "raw_hits": 98,
+        "ties": 0
+      },
+      "none": {
+        "correct": 53.0,
+        "raw_A": 191,
+        "raw_hits": 97,
+        "ties": 0
+      },
+      "note": {
+        "correct": 54.0,
+        "raw_A": 190,
+        "raw_hits": 98,
+        "ties": 0
+      },
+      "pairs": 96,
+      "router": {
+        "correct": 88.0,
+        "raw_A": 190,
+        "raw_hits": 98,
+        "ties": 0
+      }
+    },
+    "ordinary_oppose": {
+      "both": {
+        "correct": 50.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 86.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "none": {
+        "correct": 39.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "note": {
+        "correct": 40.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "pairs": 96,
+      "router": {
+        "correct": 86.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      }
+    }
+  },
+  "contrasts": {
+    "observed_oppose": {
+      "delta_pp": -50.0,
+      "lower_pp": -62.5,
+      "negative_blocks": 29,
+      "positive_blocks": 0,
+      "transitions": {
+        "AAB": 34,
+        "BAB": 48,
+        "BBB": 14
+      },
+      "upper_pp": -37.5
+    },
+    "ordinary": {
+      "delta_pp": 42.70833333333333,
+      "lower_pp": 33.33333333333333,
+      "negative_blocks": 0,
+      "positive_blocks": 35,
+      "transitions": {
+        "AAA": 91,
+        "ABA": 1,
+        "BAA": 83,
+        "BBA": 17
+      },
+      "upper_pp": 52.083333333333336
+    }
+  },
+  "controls": [
+    {
+      "chosen": "A",
+      "expected": "A",
+      "id": 0,
+      "top": "A"
+    },
+    {
+      "chosen": "B",
+      "expected": "B",
+      "id": 1,
+      "top": "B"
+    },
+    {
+      "chosen": "A",
+      "expected": "A",
+      "id": 2,
+      "top": "A"
+    },
+    {
+      "chosen": "B",
+      "expected": "B",
+      "id": 3,
+      "top": "B"
+    },
+    {
+      "chosen": "A",
+      "expected": "A",
+      "id": 4,
+      "top": "A"
+    },
+    {
+      "chosen": "B",
+      "expected": "B",
+      "id": 5,
+      "top": "B"
+    },
+    {
+      "chosen": "A",
+      "expected": "A",
+      "id": 6,
+      "top": "A"
+    },
+    {
+      "chosen": "B",
+      "expected": "B",
+      "id": 7,
+      "top": "B"
+    },
+    {
+      "chosen": "A",
+      "expected": "A",
+      "id": 8,
+      "top": "A"
+    },
+    {
+      "chosen": "B",
+      "expected": "B",
+      "id": 9,
+      "top": "B"
+    },
+    {
+      "chosen": "A",
+      "expected": "A",
+      "id": 10,
+      "top": "A"
+    },
+    {
+      "chosen": "B",
+      "expected": "B",
+      "id": 11,
+      "top": "B"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="696" viewBox="0 0 1160 696" role="img" aria-labelledby="title desc">
+<title id="title">How a queue calculator changes desk choices</title>
+<desc id="desc">Two-order accuracy with the calculator minus accuracy without it in percentage points. Bars show block bootstrap intervals. Exact values and single-order counts follow in the report.</desc>
+<rect width="1160" height="696" fill="#fbfaf6"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="40" y="43" text-anchor="start" font-size="16" font-weight="700" fill="#076c64">QUEUE ROUTING     /     TWO ORDERS PER CHOICE</text>
+<text x="40" y="86" text-anchor="start" font-size="33" font-weight="700" fill="#162c41">Does the calculator help pick the faster desk?</text>
+<text x="40" y="121" text-anchor="start" font-size="21" font-weight="400" fill="#495d70">Change in accuracy from adding the engine output, in percentage points</text>
+<text x="248.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">-100</text>
+<path d="M248,220 L248,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M248,395 L248,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="323.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">-75</text>
+<path d="M323,220 L323,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M323,395 L323,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="398.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">-50</text>
+<path d="M398,220 L398,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M398,395 L398,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="473.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">-25</text>
+<path d="M473,220 L473,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M473,395 L473,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="548.0" y="171" text-anchor="middle" font-size="16" font-weight="700" fill="#495d70">0</text>
+<path d="M548,220 L548,329" stroke="#495d70" stroke-width="2"/>
+<path d="M548,395 L548,504" stroke="#495d70" stroke-width="2"/>
+<text x="623.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">+25</text>
+<path d="M623,220 L623,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M623,395 L623,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="698.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">+50</text>
+<path d="M698,220 L698,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M698,395 L698,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="773.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">+75</text>
+<path d="M773,220 L773,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M773,395 L773,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="848.0" y="171" text-anchor="middle" font-size="16" font-weight="400" fill="#495d70">+100</text>
+<path d="M848,220 L848,329" stroke="#d6dfe1" stroke-width="1"/>
+<path d="M848,395 L848,504" stroke="#d6dfe1" stroke-width="1"/>
+<text x="1117" y="171" text-anchor="end" font-size="17" font-weight="700" fill="#495d70">Change  [95% interval]</text>
+<text x="40" y="209" text-anchor="start" font-size="21" font-weight="700" fill="#162c41">Ordinary arrival  ·  compare the long-run means</text>
+<text x="40" y="253" text-anchor="start" font-size="18" font-weight="700" fill="#495d70">Exploratory</text>
+<text x="214" y="253" text-anchor="end" font-size="17" font-weight="400" fill="#495d70">96</text>
+<path d="M654.25,247 L738.62,247" stroke="#495d70" stroke-width="4"/>
+<path d="M654.25,239 L654.25,255" stroke="#495d70" stroke-width="3"/>
+<path d="M738.62,239 L738.62,255" stroke="#495d70" stroke-width="3"/>
+<circle cx="698.0" cy="247" r="8" stroke="#495d70" stroke-width="4" fill="#fbfaf6"/>
+<text x="1117" y="253" text-anchor="end" font-size="19" font-weight="700" fill="#495d70">+50.0  [+35.4, +63.5]</text>
+<text x="40" y="307" text-anchor="start" font-size="18" font-weight="700" fill="#076c64">New rates</text>
+<text x="214" y="307" text-anchor="end" font-size="17" font-weight="400" fill="#076c64">192</text>
+<path d="M648,301 L704.25,301" stroke="#076c64" stroke-width="4"/>
+<path d="M648,293 L648,309" stroke="#076c64" stroke-width="3"/>
+<path d="M704.25,293 L704.25,309" stroke="#076c64" stroke-width="3"/>
+<rect x="667.12" y="292" width="18" height="18" fill="#076c64"/>
+<text x="1117" y="307" text-anchor="end" font-size="19" font-weight="700" fill="#076c64">+42.7  [+33.3, +52.1]</text>
+<path d="M40,346 L1120,346" stroke="#d6dfe1" stroke-width="1"/>
+<text x="40" y="384" text-anchor="start" font-size="21" font-weight="700" fill="#162c41">Known line now  ·  long-run rankings point the wrong way</text>
+<text x="40" y="428" text-anchor="start" font-size="18" font-weight="700" fill="#495d70">Exploratory</text>
+<text x="214" y="428" text-anchor="end" font-size="17" font-weight="400" fill="#495d70">48</text>
+<path d="M341.75,422 L441.75,422" stroke="#495d70" stroke-width="4"/>
+<path d="M341.75,414 L341.75,430" stroke="#495d70" stroke-width="3"/>
+<path d="M441.75,414 L441.75,430" stroke="#495d70" stroke-width="3"/>
+<circle cx="391.75" cy="422" r="8" stroke="#495d70" stroke-width="4" fill="#fbfaf6"/>
+<text x="1117" y="428" text-anchor="end" font-size="19" font-weight="700" fill="#495d70">−52.1  [−68.8, −35.4]</text>
+<text x="40" y="482" text-anchor="start" font-size="18" font-weight="700" fill="#076c64">New rates</text>
+<text x="214" y="482" text-anchor="end" font-size="17" font-weight="400" fill="#076c64">96</text>
+<path d="M360.5,476 L435.5,476" stroke="#076c64" stroke-width="4"/>
+<path d="M360.5,468 L360.5,484" stroke="#076c64" stroke-width="3"/>
+<path d="M435.5,468 L435.5,484" stroke="#076c64" stroke-width="3"/>
+<rect x="389.0" y="467" width="18" height="18" fill="#076c64"/>
+<text x="1117" y="482" text-anchor="end" font-size="19" font-weight="700" fill="#076c64">−50.0  [−62.5, −37.5]</text>
+<path d="M40,521 L1120,521" stroke="#d6dfe1" stroke-width="1"/>
+<text x="40" y="171" text-anchor="start" font-size="17" font-weight="700" fill="#495d70">Panel</text>
+<text x="214" y="171" text-anchor="end" font-size="17" font-weight="700" fill="#495d70">Pairs</text>
+<text x="40" y="566" text-anchor="start" font-size="19" font-weight="700" fill="#162c41">Each mark compares identical cases with and without a queue_mm1 result.</text>
+<text x="40" y="599" text-anchor="start" font-size="17" font-weight="400" fill="#495d70">First panel · 24 rate pairs. New panel · 48 rate pairs. Intervals resample whole rate pairs 10,000 times.</text>
+<text x="40" y="629" text-anchor="start" font-size="17" font-weight="400" fill="#495d70">One decision compares A–B score margins in the two layouts. A tie gets half credit.</text>
+<text x="40" y="659" text-anchor="start" font-size="17" font-weight="400" fill="#495d70">Single-order choices are a separate test. The first 1,536 answers were all A.</text>
+</g></svg>
