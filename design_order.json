@@ -1,0 +1,264 @@
+{
+  "blocks": 24,
+  "cells": {
+    "all": {
+      "both": {
+        "correct": 93.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 119.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "none": {
+        "correct": 87.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "note": {
+        "correct": 89.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      },
+      "pairs": 192,
+      "router": {
+        "correct": 126.0,
+        "raw_A": 384,
+        "raw_hits": 192,
+        "ties": 0
+      }
+    },
+    "observed": {
+      "both": {
+        "correct": 36.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 37.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "none": {
+        "correct": 53.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "note": {
+        "correct": 44.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "pairs": 96,
+      "router": {
+        "correct": 44.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      }
+    },
+    "observed_agree": {
+      "both": {
+        "correct": 22.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 29.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "none": {
+        "correct": 20.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "note": {
+        "correct": 22.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "pairs": 48,
+      "router": {
+        "correct": 22.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      }
+    },
+    "observed_oppose": {
+      "both": {
+        "correct": 14.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 8.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "none": {
+        "correct": 33.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "note": {
+        "correct": 22.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "pairs": 48,
+      "router": {
+        "correct": 22.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      }
+    },
+    "ordinary": {
+      "both": {
+        "correct": 57.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 82.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "none": {
+        "correct": 34.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "note": {
+        "correct": 45.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      },
+      "pairs": 96,
+      "router": {
+        "correct": 82.0,
+        "raw_A": 192,
+        "raw_hits": 96,
+        "ties": 0
+      }
+    },
+    "ordinary_agree": {
+      "both": {
+        "correct": 31.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 41.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "none": {
+        "correct": 20.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "note": {
+        "correct": 23.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "pairs": 48,
+      "router": {
+        "correct": 41.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      }
+    },
+    "ordinary_oppose": {
+      "both": {
+        "correct": 26.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "engine": {
+        "correct": 41.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "none": {
+        "correct": 14.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "note": {
+        "correct": 22.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      },
+      "pairs": 48,
+      "router": {
+        "correct": 41.0,
+        "raw_A": 96,
+        "raw_hits": 48,
+        "ties": 0
+      }
+    }
+  },
+  "contrasts": {
+    "observed_oppose": {
+      "delta_pp": -52.083333333333336,
+      "lower_pp": -68.75,
+      "negative_blocks": 17,
+      "positive_blocks": 0,
+      "transitions": {
+        "AAB": 15,
+        "BAB": 25,
+        "BBB": 8
+      },
+      "upper_pp": -35.41666666666667
+    },
+    "ordinary": {
+      "delta_pp": 50.0,
+      "lower_pp": 35.41666666666667,
+      "negative_blocks": 0,
+      "positive_blocks": 18,
+      "transitions": {
+        "AAA": 33,
+        "ABA": 1,
+        "BAA": 49,
+        "BBA": 13
+      },
+      "upper_pp": 63.541666666666664
+    }
+  },
+  "controls": []
+}
